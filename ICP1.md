@@ -1,17 +1,24 @@
 **Components/ Hardware Required:**
 
 Three different LED’s (Red, Yellow, Green)
+
 Three Resistors of same value (340 ohms)
+
 Connecting wires
+
 Breadboard (for circuit connection)
+
 Elegoo UNO Board
+
 Connector (to connect from Arduino board to PC)
+
 PC installed with Arduino Software
 
 **Video Link:** https://www.youtube.com/watch?v=3jGbFvK4bCY
 
 
 Circuit Diagram : 
+
 
 Working: Below are the steps involved for circuit connection
 
