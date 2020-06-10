@@ -18,7 +18,7 @@ PC installed with Arduino Software
 
 
 **Circuit Diagram : **
-
+![](https://github.com/akhilkanugolu/IOT/blob/master/ICP1/Documentation/Circuit%20Connection.jpg)
 
 **Working:** 
 
@@ -41,4 +41,6 @@ Similarly, connect the VCC or power supply of 5V from Arduino board to the posit
 Connect the Arduino board to PC with the help of USB connector for program compilation and output display. Program code is written defining the required inputs and outputs in the Arduino software. Run the code to check for the errors. Once compilation is completed, upload the code into Arduino board to check for output. Output: Red LED starts blinking first. After few seconds RED LED turns off and yellow LED blinks. Then after yellow LED turns off and green LED will start blinking. This process continues.
 
 **Output:**
-![](https://github.com/akhilkanugolu/IOT/blob/master/ICP1/Documentation/Output%1.jpg)
+![](https://github.com/akhilkanugolu/IOT/blob/master/ICP1/Documentation/Output%201.jpg)
+![](https://github.com/akhilkanugolu/IOT/blob/master/ICP1/Documentation/Output%202.jpg)
+![](https://github.com/akhilkanugolu/IOT/blob/master/ICP1/Documentation/Output%203.jpg)
