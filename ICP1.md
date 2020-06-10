@@ -17,10 +17,12 @@ PC installed with Arduino Software
 **Video Link:** https://www.youtube.com/watch?v=3jGbFvK4bCY
 
 
-Circuit Diagram : 
+**Circuit Diagram : **
 
 
-Working: Below are the steps involved for circuit connection
+**Working:** 
+
+Below are the steps involved for circuit connection
 
 Take the breadboard, 3 different LED’s, 3 resistors.
 Connect the positive end of Green LED to one end of resistor; the other end of resistor is connected to the 3rd pin of Arduino Board. The negative end of the LED is grounded to -ve end of breadboard with the help of connecting wire.
@@ -37,3 +39,6 @@ Similarly, connect the VCC or power supply of 5V from Arduino board to the posit
 
 
 Connect the Arduino board to PC with the help of USB connector for program compilation and output display. Program code is written defining the required inputs and outputs in the Arduino software. Run the code to check for the errors. Once compilation is completed, upload the code into Arduino board to check for output. Output: Red LED starts blinking first. After few seconds RED LED turns off and yellow LED blinks. Then after yellow LED turns off and green LED will start blinking. This process continues.
+
+**Output:**
+![](https://github.com/akhilkanugolu/IOT/blob/master/ICP1/Documentation/Output%1.jpg)
