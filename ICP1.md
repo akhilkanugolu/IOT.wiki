@@ -17,7 +17,7 @@ PC installed with Arduino Software
 **Video Link:** https://www.youtube.com/watch?v=3jGbFvK4bCY
 
 
-**Circuit Diagram : **
+**Circuit Image:**
 ![](https://github.com/akhilkanugolu/IOT/blob/master/ICP1/Documentation/Circuit%20Connection.jpg)
 
 **Working:** 
