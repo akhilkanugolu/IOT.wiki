@@ -25,6 +25,7 @@ Developing android app using MIT app inventor.
 1. Downloaded the designed app in mobile with an MIT app inventor scan code.
 1. As soon as we connect the Bluetooth, we will be able to see the temperature recording in our mobile app since we captured the temperature data in the  code.
 
+![](https://github.com/akhilkanugolu/IOT/blob/master/ICP_6/Documentation/PART1.jfif)
 
 ### Part-2
 Sending the sensor data to raspberry pi and also tweeting the same data into twitter.
@@ -35,3 +36,6 @@ Sending the sensor data to raspberry pi and also tweeting the same data into twi
 1. Gave connections to the WiFi module from bread board and arduino.
 1. Connected raspberry pi with the arduino and sending the temperature data to raspberry pi.
 1. After receiving data to raspberry pi, used python script to capture the data from it and posting a tweet using twitter tweepy library.
+
+![](https://github.com/akhilkanugolu/IOT/blob/master/ICP_6/Documentation/PART1.jfif)
+![](https://github.com/akhilkanugolu/IOT/blob/master/ICP_6/Documentation/Twitter.PNG)
