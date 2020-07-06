@@ -61,4 +61,3 @@ The Lab assignment is based on Smart IOT system that will have the capability of
 
 ![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.28.05%20PM.jpeg)
 
-![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1…
