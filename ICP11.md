@@ -42,7 +42,7 @@ In this assignment, we are going to do the Object detection with Machine Learnin
 
 
 
-
+![https://github.com/akhilkanugolu/IOT/blob/master/ICP11/Documentation/1.PNG](https://github.com/akhilkanugolu/IOT/blob/master/ICP11/Documentation/1.PNG)
 
 
 
