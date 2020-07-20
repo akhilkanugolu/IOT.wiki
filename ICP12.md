@@ -37,17 +37,19 @@ In this assignment, we are going to do the Audio classification with Machine Lea
 
 OUTPUT IMAGES:
 
-Below is the output for the drilling audio file. It is giving 96% for the drilling class.
+Below is the output for the drilling audio file. It is giving 96% for the drilling class and wave plot for the drilling audio file.
+
+![](https://github.com/akhilkanugolu/IOT/blob/master/ICP12/Documentation/2.PNG)
 
 
-The below is the wave plot for the drilling audio file.
+Below is the output for the Siren audio file. It is giving 99% for the Siren class and below is the wave plot for the Siren audio file.
+
+![](https://github.com/akhilkanugolu/IOT/blob/master/ICP12/Documentation/1.PNG)
 
 
-The below is the output for the Siren audio file. It is giving 99% for Siren class.
+Below is the output for the children's playing audio file. It is giving 99% for the Siren class and below is the wave plot for the children's playing the audio file.
 
-
-The below is the wave plot for the Siren audio file.
-
+![](https://github.com/akhilkanugolu/IOT/blob/master/ICP12/Documentation/3.PNG)
 
 CONCLUSION:
 
